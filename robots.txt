@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w32-ts-oem-roadmap-str-pin/sitemap.xml
